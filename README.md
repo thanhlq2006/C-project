@@ -9,7 +9,7 @@ A system that tracks the olympic medals of different nations. A nation is repres
 
     bronze is the number of bronze medals, which is a non-negative integer.
 
-    The program should be able to support arbitrary number of nations.
+The program supports arbitrary number of nations.
 
 System are able to process the following commands.
 
